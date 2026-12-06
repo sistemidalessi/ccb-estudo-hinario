@@ -513,3 +513,29 @@ avanço nela é de 24/09. O trabalho foi de arrumação:
 4. Revisão de terminologia com o Anderson e gabarito mais preciso para as
    cinco questões da aula 1 do 1º período, se o texto do MSA for consultado.
 5. Síncopa, contratempo e dinâmica ainda não saem da leitura da partitura.
+
+## O merge do clone antigo (16/11/2026) e a volta da `main` (06/12/2026)
+
+Em 16/11 um commit "comitar tudo" foi enviado de um clone feito antes da
+reescrita (a `main` dele estava em `c2b7f0b`, de 24/09). O merge trouxe de
+volta ao GitHub público todo o histórico antigo — apostilas com partitura,
+`dados/planos.js`, cache do Python — e deixou marcas de conflito em seis
+arquivos (`CLAUDE.md`, `.gitignore`, `package.json`, `package-lock.json`,
+`gerar-pdf.js`, `render.mjs`). Não havia conteúdo novo no merge.
+
+Em 06/12, com o ok do Anderson, a `main` voltou a `3e8b896` (FIM NA NUVEM)
+com push forçado; o objeto antigo foi limpo deste clone e conferido que o
+GitHub tem só a `main` e o Pages devolve 404 para `planos.js`. Backup do
+estado anterior: `C:\Projetos\_backup\ccb-estudo-hinario-2026-12-06-antes-do-reset.bundle`.
+
+- Aberto chamado no suporte do GitHub (06/12) para apagar do cache os
+  commits `fa0e970` e `c2b7f0b`, que ainda abriam pelo hash. Resposta vem no
+  e-mail da conta; depois, conferir com
+  `gh api repos/sistemidalessi/ccb-estudo-hinario/commits/c2b7f0b`.
+- **O clone antigo não foi achado**: no servidor só existe esta cópia. Está
+  no notebook ou no computador do escritório. Ao achar, no GitHub Desktop:
+  Repository → Remove (apagando a pasta) e clonar de novo. Nunca Push nem
+  Publish dele.
+- Sinal de alerta: se `git log` mostrar `c2b7f0b`, `a17a6bd` ou qualquer
+  commit de setembro com hash diferente dos de hoje, a cópia é anterior à
+  reescrita.
